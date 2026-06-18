@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardín de Niños Nuestro Paraíso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5.0.0/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pacifico@5.0.0/index.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-yellow-50 via-pink-50 to-purple-50 min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <img src="logo.jpeg.jpeg" alt="Nuestro Paraíso Logo" class="w-24 h-24 rounded-full object-cover">
+                    <div>
+                        <h1 class="font-pacifico text-2xl gradient-text">Nuestro Paraíso</h1>
+                        <p class="text-xs text-gray-500 -mt-1">Jardín de Niños</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="nav-link text-gray-700 font-semibold active" data-section="inicio">Inicio</a>
+                    <a href="#actividades" class="nav-link text-gray-700 font-semibold" data-section="actividades">Actividades</a>
+                    <a href="#salidas" class="nav-link text-gray-700 font-semibold" data-section="salidas">Salidas</a>
+                    <a href="#inscripciones" class="nav-link text-gray-700 font-semibold" data-section="inscripciones">Inscripciones</a>
+                    <a href="#contacto" class="nav-link text-gray-700 font-semibold" data-section="contacto">Contacto</a>
+                </div>
+                
+                <button id="menuBtn" class="md:hidden text-gray-700">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 h-full w-64 bg-white shadow-2xl md:hidden">
+            <div class="p-6">
+                <button id="closeMenu" class="absolute top-4 right-4 text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+                <div class="mt-12 space-y-6">
+                    <a href="#inicio" class="block text-gray-700 font-semibold text-lg">Inicio</a>
+                    <a href="#actividades" class="block text-gray-700 font-semibold text-lg">Actividades</a>
+                    <a href="#salidas" class="block text-gray-700 font-semibold text-lg">Salidas</a>
+                    <a href="#inscripciones" class="block text-gray-700 font-semibold text-lg">Inscripciones</a>
+                    <a href="#contacto" class="block text-gray-700 font-semibold text-lg">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de héroes -->
+    <section id="inicio" class="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="blob bg-yellow-300 w-64 h-64 top-20 left-10"></div>
+        <div class="blob bg-pink-300 w-72 h-72 bottom-10 right-10" style="animation-delay: 2s;"></div>
+        <div class="blob bg-purple-300 w-56 h-56 top-40 right-1/3" style="animation-delay: 4s;"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="inline-block px-4 py-2 bg-pink-100 rounded-full text-pink-600 font-semibold text-sm mb-6">
+                         ¡Bienvenidos a Nuestro Paraíso! 
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-6 leading-tight">
+                        Donde cada niño <span class="gradient-text">crece feliz</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Un espacio mágico donde el aprendizaje se convierte en aventura, 
+                        y cada día es una nueva oportunidad para descubrir, jugar y soñar.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#actividades" class="btn-primary text-white px-8 py-4 rounded-full font-bold shadow-lg">
+                            Conocer más
+                        </a>
+                        <a href="#contacto" class="bg-white text-gray-700 px-8 py-4 rounded-full font-bold shadow-lg border-2 border-gray-200 hover:border-pink-400 transition-colors">
+                            Inscribir a mi hijo
+                        </a>
+                    </div>
+                    
+                    <div class="mt-12 grid grid-cols-3 gap-6">
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">15+</div>
+                            <div class="text-sm text-gray-600">Años de experiencia</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">200+</div>
+                            <div class="text-sm text-gray-600">Niños felices</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">30+</div>
+                            <div class="text-sm text-gray-600">Educadores</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in relative">
+                    <div class="absolute -inset-4 bg-gradient-to-br from-yellow-400 to-pink-500 rounded-3xl blur-2xl opacity-30"></div>
+                    <img src="https://image.qwenlm.ai/public_source/f46440fe-91f4-41ee-8adf-b9065930c4bb/1127d90eb-e55e-4217-a6cb-7f1ecb1d78fc.png" 
+                         alt="Jardín de Niños Nuestro Paraíso" 
+                         class="relative rounded-3xl shadow-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actividades Diarias Section -->
+    <section id="actividades" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-yellow-100 rounded-full text-yellow-700 font-semibold text-sm mb-4">
+                    🎨 Nuestro Día a Día
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Actividades <span class="gradient-text">Diarias</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Cada día está lleno de experiencias diseñadas para estimular el desarrollo integral de nuestros niños
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16 fade-in">
+                <div class="order-2 md:order-1">
+                    <img src="https://image.qwenlm.ai/public_source/f46440fe-91f4-41ee-8adf-b9065930c4bb/142fbbf8f-57a5-4917-9041-04ef9cccccfd.png" 
+                         alt="Actividades diarias" 
+                         class="rounded-3xl shadow-xl w-full h-auto">
+                </div>
+                <div class="order-1 md:order-2">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">
+                        Desarrollo integral cada día
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        En Nuestro Paraíso, cada jornada está cuidadosamente planificada para 
+                        fomentar el desarrollo cognitivo, emocional, social y físico de los niños 
+                        a través del juego y la exploración.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-pink-100 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-pink-600">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Aprendizaje lúdico</h4>
+                                <p class="text-gray-600 text-sm">Aprender jugando es la mejor manera de crecer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-yellow-100 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-yellow-600">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Desarrollo socioemocional</h4>
+                                <p class="text-gray-600 text-sm">Fomentamos valores y habilidades sociales</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-purple-600">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Estimulación temprana</h4>
+                                <p class="text-gray-600 text-sm">Actividades adaptadas a cada edad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tarjetas de horarios diarios -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in">
+                <div class="card-hover bg-gradient-to-br from-pink-50 to-pink-100 p-6 rounded-2xl border border-pink-200">
+                    <div class="text-4xl mb-4"></div>
+                    <div class="text-sm text-pink-600 font-bold mb-2">8:00 - 9:00 AM</div>
+                    <h4 class="font-bold text-gray-800 mb-2">Bienvenida y Saludo</h4>
+                    <p class="text-sm text-gray-600">Recepción, canción de bienvenida y planificación del día</p>
+                </div>
+                <div class="card-hover bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-2xl border border-yellow-200">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <div class="text-sm text-yellow-600 font-bold mb-2">9:00 - 11:00 AM</div>
+                    <h4 class="font-bold text-gray-800 mb-2">Actividades Creativas</h4>
+                    <p class="text-sm text-gray-600">Arte, música, cuentos y expresión artística</p>
+                </div>
+                <div class="card-hover bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl border border-green-200">
+                    <div class="text-4xl mb-4"></div>
+                    <div class="text-sm text-green-600 font-bold mb-2">11:00 - 12:30 PM</div>
+                    <h4 class="font-bold text-gray-800 mb-2">Juego y Movimiento</h4>
+                    <p class="text-sm text-gray-600">Actividades al aire libre, deportes y psicomotricidad</p>
+                </div>
+                <div class="card-hover bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl border border-purple-200">
+                    <div class="text-4xl mb-4">🍎</div>
+                    <div class="text-sm text-purple-600 font-bold mb-2">12:30 - 2:00 PM</div>
+                    <h4 class="font-bold text-gray-800 mb-2">Almuerzo y Descanso</h4>
+                    <p class="text-sm text-gray-600">Alimentación saludable y tiempo de descanso</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Salidas y Paseos Section -->
+    <section id="salidas" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-green-50 to-yellow-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-green-100 rounded-full text-green-700 font-semibold text-sm mb-4">
+                    🌳 Aventuras Fuera del Aula
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Salidas y <span class="gradient-text">Paseos</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Exploramos el mundo real, visitamos fincas, parques y lugares mágicos que enriquecen la experiencia de aprendizaje
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16 fade-in">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">
+                        Aprendemos en la naturaleza
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Las salidas educativas son una parte fundamental de nuestro programa. 
+                        Los niños descubren la naturaleza, conocen animales, aprenden sobre 
+                        el medio ambiente y crean recuerdos inolvidables.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm">
+                            <div class="text-2xl mb-2">🐄</div>
+                            <h5 class="font-bold text-gray-800 text-sm">Visitas a Fincas</h5>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm">
+                            <div class="text-2xl mb-2">🌳</div>
+                            <h5 class="font-bold text-gray-800 text-sm">Parques Ecológicos</h5>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm">
+                            <div class="text-2xl mb-2">🎭</div>
+                            <h5 class="font-bold text-gray-800 text-sm">Teatro Infantil</h5>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm">
+                            <div class="text-2xl mb-2">️</div>
+                            <h5 class="font-bold text-gray-800 text-sm">Museos</h5>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://image.qwenlm.ai/public_source/f46440fe-91f4-41ee-8adf-b9065930c4bb/149518e65-5112-47ef-807f-48f686dd4040.png" 
+                         alt="Salidas y paseos" 
+                         class="rounded-3xl shadow-xl w-full h-auto">
+                </div>
+            </div>
+            
+            <!-- Próximos viajes -->
+            <div class="fade-in">
+                <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">📅 Próximas Salidas</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="card-hover bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">PRÓXIMA</span>
+                            <span class="text-gray-500 text-sm">15 de Julio</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-lg mb-2">Granja Educativa El Paraíso</h4>
+                        <p class="text-gray-600 text-sm mb-4">Los niños conocerán animales de granja, ordeñarán vacas y aprenderán sobre el origen de los alimentos.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>🕘 8:00 AM - 2:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="card-hover bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-bold">JULIO</span>
+                            <span class="text-gray-500 text-sm">22 de Julio</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-lg mb-2">Parque Ecológico</h4>
+                        <p class="text-gray-600 text-sm mb-4">Caminata por senderos naturales, observación de aves y actividades de reciclaje en la naturaleza.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>🕘 9:00 AM - 1:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="card-hover bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-xs font-bold">AGOSTO</span>
+                            <span class="text-gray-500 text-sm">5 de Agosto</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-lg mb-2">Museo de los Niños</h4>
+                        <p class="text-gray-600 text-sm mb-4">Experiencia interactiva con exhibiciones científicas, artísticas y culturales diseñadas para niños.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>🕘 9:00 AM - 3:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inscripciones Section -->
+    <section id="inscripciones" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-purple-100 rounded-full text-purple-700 font-semibold text-sm mb-4">
+                    📝 Únete a Nuestra Familia
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Requisitos de <span class="gradient-text">Inscripción</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Queremos que el proceso de inscripción sea sencillo. Aquí te compartimos todo lo que necesitas
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                <div>
+                    <img src="https://image.qwenlm.ai/public_source/f46440fe-91f4-41ee-8adf-b9065930c4bb/1a50e4071-cc77-452d-b278-125723314f8f.png" 
+                         alt="Inscripciones" 
+                         class="rounded-3xl shadow-xl w-full h-auto">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">
+                        Documentos necesarios
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-pink-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-pink-500 text-white flex items-center justify-center font-bold flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Acta de nacimiento del niño</h4>
+                                <p class="text-sm text-gray-600">Copia legible del acta de nacimiento</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-yellow-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-yellow-500 text-white flex items-center justify-center font-bold flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">CURP del niño</h4>
+                                <p class="text-sm text-gray-600">Clave Única de Registro de Población</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-green-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Cartilla de vacunación</h4>
+                                <p class="text-sm text-gray-600">Actualizada y con todas las dosis correspondientes</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-purple-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold flex-shrink-0">4</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Identificación oficial del padre/madre</h4>
+                                <p class="text-sm text-gray-600">INE, pasaporte o cédula profesional</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-blue-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold flex-shrink-0">5</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">4 fotografías tamaño infantil</h4>
+                                <p class="text-sm text-gray-600">Recientes, a color y fondo blanco</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 bg-gradient-to-r from-red-50 to-transparent p-4 rounded-xl">
+                            <div class="w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold flex-shrink-0">6</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Certificado médico</h4>
+                                <p class="text-sm text-gray-600">Constancia de buena salud del niño</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-6 bg-gradient-to-r from-yellow-100 to-pink-100 rounded-2xl">
+                        <h4 class="font-bold text-gray-800 mb-2">💡 Edades que atendemos:</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white px-3 py-1 rounded-full text-sm font-semibold text-gray-700">Maternal: 1-2 años</span>
+                            <span class="bg-white px-3 py-1 rounded-full text-sm font-semibold text-gray-700">Preescolar I: 2-3 años</span>
+                            <span class="bg-white px-3 py-1 rounded-full text-sm font-semibold text-gray-700">Preescolar II: 3-4 años</span>
+                            <span class="bg-white px-3 py-1 rounded-full text-sm font-semibold text-gray-700">Preescolar III: 4-5 años</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto / Buzón Section -->
+    <section id="contacto" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-pink-50 via-purple-50 to-yellow-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-pink-100 rounded-full text-pink-700 font-semibold text-sm mb-4">
+                    💌 Buzón de Contacto
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Déjanos tus <span class="gradient-text">Datos</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    ¿Tienes dudas o quieres más información? Déjanos tus datos y te contactaremos a la brevedad
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 fade-in">
+                <div class="bg-white p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">📬 Formulario de Contacto</h3>
+                    <form id="contactForm" class="space-y-5">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Nombre del padre/madre *</label>
+                            <input type="text" id="parentName" required 
+                                   class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none"
+                                   placeholder="Tu nombre completo">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Correo electrónico *</label>
+                            <input type="email" id="email" required 
+                                   class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none"
+                                   placeholder="tu@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Teléfono *</label>
+                            <input type="tel" id="phone" required 
+                                   class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none"
+                                   placeholder="(555) 123-4567">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Nombre del niño(a)</label>
+                            <input type="text" id="childName" 
+                                   class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none"
+                                   placeholder="Nombre de tu hijo(a)">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Edad del niño(a)</label>
+                            <select id="childAge" class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none">
+                                <option value="">Selecciona una opción</option>
+                                <option value="1">1 año</option>
+                                <option value="2">2 años</option>
+                                <option value="3">3 años</option>
+                                <option value="4">4 años</option>
+                                <option value="5">5 años</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Mensaje o dudas</label>
+                            <textarea id="message" rows="4" 
+                                      class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none resize-none"
+                                      placeholder="¿En qué podemos ayudarte?"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="btn-primary w-full text-white py-4 rounded-xl font-bold text-lg shadow-lg">
+                            Enviar mis datos ✨
+                        </button>
+                    </form>
+                    
+                    <div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border border-green-300 rounded-xl text-green-700 text-center">
+                        ✅ ¡Gracias! Hemos recibido tus datos. Te contactaremos muy pronto.
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-2xl flex-shrink-0">📞</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Teléfono</h4>
+                                <p class="text-gray-600"> Profe Mireya 321 3073648</p>
+                                <p class="text-gray-600">Profe Sandra 323 4951501</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center text-2xl flex-shrink-0">📧</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Correo electrónico</h4>
+                                <p class="text-gray-600">info@nuestroparaiso.edu</p>
+                                <p class="text-gray-600">inscripciones@nuestroparaiso.edu</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-2xl flex-shrink-0">📍</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Dirección</h4>
+                                <p class="text-gray-600">Calle 63G #119B - 35 "Engativa"</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-2xl flex-shrink-0">🕐</div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Horario de atención</h4>
+                                <p class="text-gray-600">Lunes a Viernes: 8:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-pink-500 to-purple-500 p-6 rounded-2xl shadow-lg text-white">
+                        <h4 class="font-bold mb-2 text-lg"> ¿Por qué elegirnos?</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center"><span class="mr-2">✓</span> Personal altamente capacitado</li>
+                            <li class="flex items-center"><span class="mr-2">✓</span> Instalaciones seguras y modernas</li>
+                            <li class="flex items-center"><span class="mr-2">✓</span> Programa bilingüe</li>
+                            <li class="flex items-center"><span class="mr-2">✓</span> Alimentación balanceada incluida</li>
+                            <li class="flex items-center"><span class="mr-2">✓</span> Seguro escolar</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página-->
+    <footer class="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="logo.jpeg.jpeg" alt="Nuestro Paraíso Logo" class="w-20 h-20 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-pacifico text-xl">Nuestro Paraíso</h3>
+                            <p class="text-xs text-gray-400">Jardín de Niños</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Formando niños felices, curiosos y creativos desde hace más de 15 años.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#inicio" class="hover:text-pink-400 transition-colors">Inicio</a></li>
+                        <li><a href="#actividades" class="hover:text-pink-400 transition-colors">Actividades</a></li>
+                        <li><a href="#salidas" class="hover:text-pink-400 transition-colors">Salidas</a></li>
+                        <li><a href="#inscripciones" class="hover:text-pink-400 transition-colors">Inscripciones</a></li>
+                        <li><a href="#contacto" class="hover:text-pink-400 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>📞 321 3073648</li>
+                        <li>📧 info@nuestroparaiso.edu</li>
+                        <li>📍 Calle 63G #119B - 35 "Engativa"</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Síguenos</h4>
+                    <div class="flex space-x-3">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-500 transition-colors">
+                            
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-500 transition-colors">
+                            📷
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-500 transition-colors">
+                            
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-500 transition-colors">
+                            ▶️
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>© 2026 Jardín de Niños Nuestro Paraíso. Todos los derechos reservados. 💛</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Alternar menú móvil
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenu = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('open');
+        });
+        
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('open');
+        });
+        
+        // Cerrar el menú móvil al hacer clic en un enlace.
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+            });
+        });
+        
+        // Enlace de navegación activo al desplazarse
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-section') === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Animación de aparición gradual al desplazarse
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        fadeElements.forEach(el => observer.observe(el));
+        
+        // Envío del formulario de contacto
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const parentName = document.getElementById('parentName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const childName = document.getElementById('childName').value;
+            const childAge = document.getElementById('childAge').value;
+            const message = document.getElementById('message').value;
+            
+            // Simular envío de formulario
+            console.log('Form submitted:', { parentName, email, phone, childName, childAge, message });
+            
+            // Mostrar mensaje de éxito
+            successMessage.classList.remove('hidden');
+            contactForm.reset();
+            
+            // Ocultar el mensaje de éxito después de 5 segundos.
+            setTimeout(() => {
+                successMessage.classList.add('hidden');
+            }, 5000);
+            
+            // Desplázate hasta el mensaje de éxito
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+        
+        // Desplazamiento suave para enlaces de anclaje
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
